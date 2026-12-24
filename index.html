@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Stands Us｜福島のプログラミング教育とシステム開発</title>
+<meta name="claude:search" content="Stands Usのコーポレートサイト。福島県郡山市のプログラミングスクール「スタプロ」と、システム・Web開発の事業、実績、メンバー、お知らせ、問い合わせ先を紹介する。スクロールでロゴをくぐり、Web画面が分解し、教室へ入っていく、白・黒・柿色のランディングページ。">
+<meta name="description" content="福島県郡山市のStands Us。小中高生向けプログラミングスクール「スタプロ」の運営と、システム・Web開発を行っています。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap">
+<link rel="icon" href="a/icon.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header id="head">
+  <a class="logo" href="#top" aria-label="Stands Us トップへ"><svg id="logo" viewBox="0 0 100 100" aria-hidden="true"><path/></svg>Stands Us</a>
+  <nav aria-label="メニュー"><a href="#jigyo">事業</a><a href="#stapro">スタプロ</a><a href="#jisseki">実績</a><a href="#member">メンバー</a><a href="#contact">相談</a></nav>
+</header>
+<main>
+
+<section class="scene" id="top" style="--len:400"><div class="stage">
+  <div class="fill" id="world">
+    <img class="layer" id="field" src="a/field.jpg" alt="">
+    <p class="wordmark" id="wordmark" aria-hidden="true"><span>Stands</span> <span>Us</span></p>
+    <img class="layer" id="team" src="a/team.webp" alt="郡山の広場に並んで立つ、Stands Usの5人">
+  </div>
+  <div class="shade" id="shade"></div>
+  <canvas class="fill" id="cover"></canvas>
+  <div class="hero" id="hero">
+    <h1>「わかる」から<br>「創れる」へ。</h1>
+    <p>福島県郡山市で、プログラミングを教え、<br>システムとWebサイトをつくっています。</p>
+  </div>
+  <div class="stand" id="stand">
+    <h2>福島で、立ち上がる。</h2>
+    <p>Stand（立ち上がる）と、Us（5人の仲間）。<br>社名とロゴに込めた、起業したときの想いです。</p>
+  </div>
+</div></section>
+
+<section class="scene" id="jigyo" style="--len:440"><div class="stage sky">
+  <div class="fill" id="bench"><div id="stack">
+    <div class="sheet s-auto"><i>フォーム</i><u></u><i>シート</i><u></u><i>通知</i></div>
+    <div class="sheet s-data"></div>
+    <div class="sheet s-code"><pre></pre></div>
+    <div class="sheet s-view"><img src="a/w_hobokue.jpg" alt="制作したサイト「ほぼいえクエスト」の画面"></div>
+  </div></div>
+  <svg class="fill" id="lines" aria-hidden="true"></svg>
+  <div class="intro" id="devTitle"><h2>1枚の画面の裏まで、つくる</h2><p>システム・Web開発。日々の業務を自動化するツールから、新しいWebサービスまで、お客様に合わせて開発します。</p></div>
+  <dl id="labels"></dl>
+</div></section>
+
+<section class="scene" id="stapro" style="--len:400"><div class="stage kaki">
+  <div class="fill" id="desk"><div id="monitor"><div id="screen"><img id="klass" src="a/class.jpg" alt="スクリーンの前で話す講師と、パソコンを囲む子どもたち"><p id="screenText">「使う人」から<br>「作る人」へ<b></b></p></div><i></i><s></s></div></div>
+  <div class="shade left" id="shade2"></div>
+  <div class="room" id="room"><h2>プログラミングスクール<br><b>スタプロ</b></h2><p>小学生から高校生まで。現役の工学部大学生が、マンツーマンで直接教えます。オンラインでも、郡山の教室（佐藤塾）でも受けられます。</p><a class="btn" href="https://forms.gle/Uw9goUBRVnk4VAZ69">無料体験に申し込む</a></div>
+</div></section>
+
+<section class="scene" id="course" style="--len:480"><div class="stage kaki">
+  <p class="ring-word" aria-hidden="true">COURSE</p>
+  <div class="ring-wrap"><div class="ring" id="ring"></div></div>
+  <div class="ring-cap"><button id="prev" aria-label="前のコース"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div aria-live="polite"><h3 id="cName"></h3><p id="cText"></p></div><button id="next" aria-label="次のコース"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</div></section>
+
+<section class="scene" id="jisseki" style="--len:680"><div class="stage night">
+  <canvas class="fill" id="dots"></canvas>
+  <h2 class="works-title" id="worksTitle">つくってきたもの</h2>
+  <ol class="tunnel" id="tunnel"></ol>
+  <div class="last" id="last"><h2>次は、あなたの仕事で。</h2><p>「こんなことできる？」の段階から、ご相談ください。</p><a class="btn" href="https://forms.gle/BRnJNeVkoiUVS3GL9">相談する</a></div>
+</div></section>
+
+<section class="scene" id="member" style="--len:620"><div class="stage sky">
+  <p class="bigname" id="bigname" aria-hidden="true"></p>
+  <div class="fill" id="row"></div>
+  <div class="who" id="who" aria-live="polite"><h2></h2><p></p></div>
+</div></section>
+
+<section class="info">
+  <div class="wrap two" id="news">
+    <div><h2>お知らせ</h2><p>教室の予約枠やお休みは、教室サイトで配信しています。</p><a class="line" href="https://sgrum.com/web/stadsus-stapuro/information/">お知らせをすべて見る</a></div>
+    <ul class="news">
+      <li><time datetime="2026-08-25">2026.8.25</time><a href="https://sgrum.com/web/stadsus-stapuro/information/single.html?seq=48">9月の予約枠を配信しました</a></li>
+      <li><time datetime="2026-07-25">2026.7.25</time><a href="https://sgrum.com/web/stadsus-stapuro/information/single.html?seq=44">8月の予約枠と、夏休み期間の教室運営について</a></li>
+      <li><time datetime="2026-05-09">2026.5.9</time><a href="https://sgrum.com/web/stadsus-stapuro/information/single.html?seq=31">Pythonコースのお知らせ</a></li>
+      <li><time datetime="2026-05-09">2026.5.9</time><a href="https://sgrum.com/web/stadsus-stapuro/information/single.html?seq=30">第8回マインクラフトカップへの取り組みと保護者説明会</a></li>
+    </ul>
+  </div>
+  <div class="wrap two" id="company">
+    <div><h2>会社概要</h2></div>
+    <dl class="table">
+      <div><dt>名称</dt><dd>Stands Us</dd></div>
+      <div><dt>代表</dt><dd>小貫 譲司</dd></div>
+      <div><dt>事業</dt><dd>プログラミング教育（スタプロ）<br>システム・Web開発</dd></div>
+      <div><dt>教室</dt><dd>佐藤塾-プログラミング教室<br>〒963-0201 福島県郡山市大槻町西ノ宮西59<br><a class="line" href="https://www.google.com/maps/search/?api=1&amp;query=福島県郡山市大槻町西ノ宮西59">地図を開く</a></dd></div>
+      <div><dt>電話</dt><dd><a href="tel:09013732917">090-1373-2917</a><br>平日・土日祝 9:00〜17:00</dd></div>
+    </dl>
+  </div>
+  <img class="wide" src="a/walk.jpg" loading="lazy" alt="並んでこちらへ歩いてくる5人">
+  <div class="contact" id="contact"><div class="wrap two">
+    <div><h2>まずは、<br>話してみませんか。</h2></div>
+    <div class="ways">
+      <a href="https://forms.gle/BRnJNeVkoiUVS3GL9"><b>システム・Web開発の相談</b><span>お問い合わせフォームへ</span></a>
+      <a href="https://forms.gle/Uw9goUBRVnk4VAZ69"><b>スタプロの無料体験</b><span>申し込みフォームへ</span></a>
+      <a href="https://www.instagram.com/standsus_fukushima/"><b>日々の活動と授業の様子</b><span>Instagram @standsus_fukushima</span></a>
+      <p>メール　<a href="mailto:standsus.fukushima@gmail.com">standsus.fukushima@gmail.com</a></p>
+    </div>
+  </div></div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Stands Us</span><a href="https://sgrum.com/web/stadsus-stapuro/#inline-privacy">プライバシーポリシー</a></div></footer>
+<script src="main.js?v=1"></script>
+</body>
+</html>
